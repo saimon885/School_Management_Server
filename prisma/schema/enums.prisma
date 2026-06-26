@@ -1,0 +1,10 @@
+enum Role {
+    USER
+    ADMIN
+    TEACHER
+}
+
+enum Status {
+    ACTIVE
+    BLOCK
+}

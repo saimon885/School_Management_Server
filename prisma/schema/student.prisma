@@ -1,0 +1,11 @@
+model Student {
+    id      String @id @default(uuid())
+    roll    Int    @unique
+    phone   String @unique
+    address String
+
+    user_id String @unique
+    user    User   @relation(fields: [user_id], references: [id])
+
+    @@map("students")
+}

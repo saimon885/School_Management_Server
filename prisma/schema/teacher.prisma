@@ -1,0 +1,9 @@
+model Teacher {
+    id          String    @id @default(uuid())
+    user_id     String    @unique
+    user        User   @relation(fields: [user_id], references: [id])
+    phone       String @unique
+    designation String
+
+    @@map("teachers")
+}
